@@ -1,20 +1,82 @@
-<h3 align="center">A passionate frontend developer from India</h3>
+ 
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=alhaje4u-ui&label=Profile%20views&color=0e75b6&style=flat" alt="alhaje4u-ui" /> </p>
+# NAGI
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=alhaje4u-ui" alt="alhaje4u-ui" /></a> </p>
+### FiveM Developer · Fullstack Developer · Software Engineer
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+Building custom FiveM experiences, advanced vRP systems and modern web applications.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-</p>
+<img src="https://komarev.com/ghpvc/?username=alhaje4u-ui&style=for-the-badge&color=2ecc71&label=PROFILE+VIEWS" />
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> </p>
+</div>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=alhaje4u-ui&show_icons=true&locale=en&layout=compact" alt="alhaje4u-ui" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=alhaje4u-ui&show_icons=true&locale=en" alt="alhaje4u-ui" /></p>
+## About Me
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=alhaje4u-ui&" alt="alhaje4u-ui" /></p>
+I'm a developer focused on building powerful and scalable software solutions.
+
+- FiveM development with **vRP 1.0**
+- Custom scripts, resources and game systems
+- Fullstack web development
+- Modern interfaces and NUI development
+- Backend systems, APIs and integrations
+- Discord bots and automation
+
+I enjoy turning ideas into functional, optimized and well-designed projects.
+
+## Tech Stack
+
+<div align="center">
+
+### FiveM & Game Development
+
+<img src="https://skillicons.dev/icons?i=lua" />
+
+### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js" />
+
+### Backend & Programming
+
+<img src="https://skillicons.dev/icons?i=php,nodejs" />
+
+### Tools & Environment
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,windows" />
+
+</div>
+
+---
+
+## GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=alhaje4u-ui&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alhaje4u-ui&layout=compact&theme=github_dark&hide_border=true" />
+
+<img width="70%" src="https://streak-stats.demolab.com?user=alhaje4u-ui&theme=github-dark-blue&hide_border=true" />
+
+</div>
+
+---
+
+## Current Focus
+
+- Developing advanced FiveM resources
+- Building custom vRP systems
+- Creating modern web applications
+- Improving performance and code quality
+
+---
+
+<div align="center">
+
+**Designed & Developed by NAGI**
+
+*Code. Create. Innovate.*
+
+</div>
